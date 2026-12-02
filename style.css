@@ -1,0 +1,366 @@
+body{
+    background-color: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+h1{
+    color: #e62429;
+    text-align: center;
+    font-size:40px;
+}
+
+img{
+    width:250px;
+    height:300px;
+    object-fit:cover;
+}
+
+.navbar{
+    background-color:black;
+    padding:20px 30px;
+    align-items:center;
+    display:flex;
+    justify-content:space-between;
+    border-bottom: 2px solid #e62429;
+}
+
+.logo{
+    color:red;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.navbar ul{
+    list-style-type:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap: 25px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+
+}
+
+.hero {
+    height: 600px;
+
+    background-image: url("images/ave.jpeg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    display: flex;
+
+    align-items: center;
+
+    padding-left: 80px;
+}
+
+.hero-content {
+    color: white;
+}
+
+.hero h1 {
+    font-size: 70px;
+    color: red;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    font-size: 25px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    background-color: red;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+.heroes {
+    background-color: black;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.heroes h2 {
+    color: red;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.hero-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.hero-card {
+    background-color: #222222;
+    width: 250px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px black;
+    transition: 0.4s;
+
+    .hero-card:hover {
+    transform: translateY(-10px);
+    border: 2px solid red;
+    box-shadow: 0 10px 25px red;
+}
+}
+
+.hero-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.hero-card h3 {
+    color: red;
+    font-size: 20px;
+}
+
+.hero-card p {
+    color: white;
+}
+
+.hero-card img {
+    transition: 0.4s;
+}
+
+.hero-card:hover img {
+    transform: scale(1.05);
+}
+
+
+.stones {
+    background-color: #111111;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.stones h2 {
+    color: red;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.stone-container {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.stone-card {
+    width: 150px;
+    padding: 20px;
+    background-color: black;
+    border-radius: 10px;
+}
+
+.stone {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: auto;
+    box-shadow: 0 0 20px currentColor;
+}
+
+.blue {
+    background-color: blue;
+    color: blue;
+}
+
+.yellow {
+    background-color: yellow;
+    color: yellow;
+}
+
+.red {
+    background-color: red;
+    color: red;
+}
+
+.purple {
+    background-color: purple;
+    color: purple;
+}
+
+.green {
+    background-color: green;
+    color: green;
+}
+
+.orange {
+    background-color: orange;
+    color: orange;
+}
+
+.stone-card h3 {
+    color: white;
+    font-size: 15px;
+}
+
+.stone-card p {
+    color: white;
+}
+
+.movies {
+    background-color: black;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.movies h2 {
+    color: red;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.movie-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.movie-card {
+    background-color: #222222;
+    width: 220px;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.movie-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.movie-card h3 {
+    color: red;
+}
+
+.movie-card p {
+    color: white;
+}
+
+.movie-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px red;
+}
+
+.footer {
+    background-color: #111111;
+    padding: 50px 20px;
+    text-align: center;
+    border-top: 2px solid red;
+}
+
+.footer h2 {
+    color: red;
+    font-size: 30px;
+}
+.footer h3 {
+    color:cadetblue;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    color: white;
+    font-size: 15px;
+}
+
+.footer-links {
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+.footer-links a:hover {
+    color: red;
+}
+
+.footer .copyright {
+    color: gray;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+    height: 450px;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero h2 {
+    font-size: 18px;
+}
+.hero-container {
+    gap: 15px;
+}
+
+.hero-card {
+    width: 220px;
+}
+
+.movie-container {
+    gap: 15px;
+}
+
+.movie-card {
+    width: 220px;
+}
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.footer-links a {
+    margin: 0;
+}
+
+}
